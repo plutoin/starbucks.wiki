@@ -1,1 +1,1 @@
-Welcome to the starbucks wiki!
+## ✏️ Things I've Learned
