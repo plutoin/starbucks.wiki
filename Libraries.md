@@ -1,5 +1,3 @@
-## ✔️ Libraries
-
 ### 1️. reset css
 - css 설정 모두 초기화(뷰포트에 기본적으로 지정되어 있는 margin 값 등의 제거 위함)
 - `reset.min.css`에서 html 코드 복사
