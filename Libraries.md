@@ -4,7 +4,7 @@
 - min 파일은 다량의 데이터를 압축한 것이므로 일반 `reset.css` 파일보다 주로 사용
 - [reset-css CDN](https://www.jsdelivr.com/package/npm/reset-css)
 
-### 2️. material icons
+### 2️. Material Icons
 - 구글에서 제공하는 머터리얼 아이콘
 - [Google Fonts](https://fonts.google.com/icons)
 
