@@ -14,10 +14,10 @@ body {
 }
 ```
 
-> 어떠한 전환 효과도 없이 삽입했으므로 '뒤' 글자가 뒤집혀서 나타남
+어떠한 전환 효과도 없이 삽입했으므로 '뒤' 글자가 뒤집혀서 나타남  
 <img src="https://user-images.githubusercontent.com/66389585/126861465-fc950fef-e51a-4c33-bac1-0b1a77f9d135.png" width="200px" height="auto">
 
-#
+---
 
 
 ```css
@@ -39,10 +39,10 @@ body {
 }
 ```
 
-> 부모 기준으로 배치했기 때문에 '앞' 박스와 '뒤' 박스가 합쳐져 같은 공간에 나타남
+부모 기준으로 배치했기 때문에 '앞' 박스와 '뒤' 박스가 합쳐져 같은 공간에 나타남  
 <img src="https://user-images.githubusercontent.com/66389585/126861576-9fa642ea-3f82-4802-8ff4-dbd62cf43168.png" width="200px">
 
-#
+---
 
 
 ```css
@@ -74,7 +74,7 @@ body {
 
 <img src="https://user-images.githubusercontent.com/66389585/126861577-c9839e13-df50-4a21-b258-dad662178822.gif" width="200px">
 
-#
+---
 
 
 ```css
@@ -112,5 +112,5 @@ body {
 }
 ```
 
-> 원근법 추가되어 조금 더 매끄러운 전환 효과 연출 가능
+원근법 추가되어 조금 더 매끄러운 전환 효과 연출 가능  
 <img src="https://user-images.githubusercontent.com/66389585/126861579-9ae152fd-12f3-4349-867b-bdd65e70880e.gif" width="200px">
