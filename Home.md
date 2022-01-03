@@ -14,4 +14,4 @@
 
 ### ✏️ Errors
 프로젝트 완성 후 유지 단계에서 발생한 에러와 해결 방법 정리
-- [Swiper]()
+- [Swiper](https://github.com/plutoin/starbucks/wiki/Swiper)
