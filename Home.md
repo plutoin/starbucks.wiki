@@ -11,3 +11,7 @@
 - [Open Graph & Twitter Card](https://github.com/plutoin/starbucks/wiki/Open-Graph-&-Twitter-Card)
 - [BEM](https://github.com/plutoin/starbucks/wiki/BEM)
 - [3D Animation](https://github.com/plutoin/starbucks/wiki/3D-Animation)
+
+### ✏️ Errors
+프로젝트 완성 후 유지 단계에서 발생한 에러와 해결 방법 정리
+- [Swiper]()
